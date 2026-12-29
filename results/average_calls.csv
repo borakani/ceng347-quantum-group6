@@ -1,0 +1,5 @@
+problem,M,best_r,calls_per_run,grover_theory,grover_simulation,random_theory,random_simulation,no_repeat_theory,no_repeat_simulation,trials,seed
+P1,1,4,5,5.0041,5.0049,32.0000,32.1131,16.5000,16.6609,10000,7
+P2,2,3,4,4.1609,4.1721,16.0000,16.0527,11.0000,10.9925,10000,7
+P4,4,2,3,3.1736,3.1777,8.0000,7.8489,6.6000,6.4900,10000,7
+P8,8,1,2,2.0000,2.0000,4.0000,4.0320,3.6667,3.6525,10000,7
