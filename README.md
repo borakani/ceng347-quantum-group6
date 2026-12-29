@@ -6,6 +6,10 @@ We use Grover's algorithm to place five exams (A to E) into two time slots so th
 
 ![Conflict graph with a valid assignment](figures/G1_graph.png)
 
+## Demo video
+
+[Watch the demo on YouTube](https://youtu.be/4WG8ITsTlSE)
+
 ## Problems
 
 All problems have N = 32 possible assignments. Changing the rules changes the number of solutions M.
@@ -30,10 +34,12 @@ Bit strings are written in the order ABCDE, with 0 = morning and 1 = afternoon.
 
 ## Setup
 
+Requires Python 3.11 or newer.
+
 ```
 git clone https://github.com/borakani/ceng347-quantum-group6.git
 cd ceng347-quantum-group6
-python3 -m venv .venv
+python3 -m venv .venv            # Windows: python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
